@@ -12,13 +12,13 @@ public class StudentService {
 
     @Autowired
     private StudentRepository studentRepository;
+    
+    public StudentEntity createStudent(StudentEntity studentEntity) {
+        return studentRepository.save(studentEntity);
+    }
 
     public List<StudentEntity> getAllStudents() {
         return studentRepository.findAll();
-    }
-
-    public StudentEntity saveStudent(StudentEntity studentEntity) {
-        return studentRepository.save(studentEntity);
     }
 
     public StudentEntity getStudentById(Long id) {
