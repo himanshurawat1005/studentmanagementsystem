@@ -22,7 +22,7 @@ public class StudentController {
         return studentService.saveStudent(studentEntity);
     }
 
-    // Get all studnets
+    // Get all students
     @GetMapping
     public List<StudentEntity> getAllStudents() {
         return studentService.getAllStudents();
